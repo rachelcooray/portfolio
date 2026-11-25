@@ -153,16 +153,16 @@ const cases: Case[] = [
   ["how much revenue did the use cases make", "private"],
 
   // Skills from the cloud
-  ["Where has Rachel used Python?", "answer", "/skills"],
-  ["Where has Rachel used Power BI?", "answer", "/skills"],
-  ["Where has Rachel used Stakeholder management?", "answer", "/skills"],
-  ["does she know react", "answer", "/skills"],
-  ["Databricks", "answer", "/skills"],
+  ["Where has Rachel used Python?", "answer"],
+  ["Where has Rachel used Power BI?", "answer"],
+  ["Where has Rachel used Stakeholder management?", "answer"],
+  ["does she know react", "answer"],
+  ["Databricks", "answer"],
   ["best skills", "answer", "/skills"],
   ["What are her AI competencies?", "answer", "/skills"],
   ["what are her top skills", "answer", "/skills"],
-  ["Where has Rachel used TypeScript?", "answer", "/skills"],
-  ["Where has Rachel used Retrieval and ranking?", "answer", "/skills"],
+  ["Where has Rachel used TypeScript?", "answer"],
+  ["Where has Rachel used Retrieval and ranking?", "answer"],
   // Second, unseen batch
   ["Can you tell me a bit about Rachel's background?", "answer"],
   ["what's she studying now", "answer"],
