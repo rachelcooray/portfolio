@@ -2,7 +2,7 @@
 // (scripts/test-agent.ts). It never writes new text: every answer is a
 // published FAQ answer or a quoted passage from content.ts, or one of the
 // fixed replies below. It only knows about Rachel.
-import { aiCompetencies, askFaqs, askMore, site, skillCloud, thinkingLayer, toolkitStack, type Passage } from "@/content/content";
+import { aiCompetencies, askFaqs, askMore, buildLog, octave, site, skillCloud, thinkingLayer, toolkitStack, type Passage } from "@/content/content";
 
 export type Answer = { text: string; title: string; href: string; label: string };
 export type Kind = "empty" | "smalltalk" | "private" | "contact" | "recruiter" | "handoff" | "answer" | "none";
@@ -259,20 +259,56 @@ export function answerFor(q: string, passages: Passage[], faqOnly = false): Answ
 const LAYERS = [thinkingLayer, ...toolkitStack];
 const TOOL_NAMES = [...new Set([...LAYERS.flatMap((l) => l.tools), ...skillCloud.map((w) => w.name)])].sort((a, b) => b.length - a.length);
 
-export function skillAnswer(q: string): Answer | null {
+const SECTION_RANK: Record<string, number> = { experience: 0, how: 1, buildlog: 2, research: 3, teaching: 4, recognition: 5, volunteer: 6, education: 7, work: 8, skills: 9 };
+const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+// A question about one named tool. First choice: the published sentence where
+// Rachel actually used it, quoted with where it comes from. Otherwise a plain
+// line saying which part of her toolkit it belongs to.
+export function skillAnswer(q: string, passages: Passage[] = []): Answer | null {
   const ql = ` ${q.toLowerCase()} `;
-  const name = TOOL_NAMES.find((t) => new RegExp(`[^a-z0-9]${t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}[^a-z0-9]`).test(ql));
+  const name = TOOL_NAMES.find((t) => new RegExp(`[^a-z0-9]${esc(t.toLowerCase())}[^a-z0-9]`).test(ql));
   if (!name) return null;
+  const re = new RegExp(`(^|[^a-z0-9])${esc(name.toLowerCase())}([^a-z0-9]|$)`, "i");
+  const hits = passages
+    .filter((p) => !p.id.startsWith("stack-") && p.id !== "skills" && !p.id.startsWith("faq"))
+    .flatMap((p) =>
+      (p.text.replace(/\.js\b/g, "\u0000js").match(/[^.!?]+[.!?]+/g) ?? [])
+        .map((x) => x.replace(/\u0000js/g, ".js").trim())
+        .filter((x) => re.test(x))
+        .map((sentence) => ({ p, sentence })),
+    )
+    .filter((h) => !/^(I|My|Me|Built with|Used at work|Explored|Tools)\b/i.test(h.sentence) && h.sentence.length >= 40 && h.sentence.length < 260)
+    .sort((a, b) => (SECTION_RANK[a.p.section] ?? 10) - (SECTION_RANK[b.p.section] ?? 10) || a.sentence.length - b.sentence.length);
+  // Tools she lists as explored, not yet used at work, say exactly that.
+  const explored = passages.some((p) => new RegExp(`Explored:[^.]*${esc(name)}`, "i").test(p.text));
+  if (!hits[0] && explored) {
+    return { text: `${name} is one Rachel has explored on her own, rather than used at work yet.`, title: name, href: "/skills", label: "Skills" };
+  }
+  if (hits[0]) {
+    const h = hits[0];
+    const r = routeFor(h.p);
+    return { text: `${h.sentence} (From ${h.p.title}.)`, title: name, href: r.href, label: r.label };
+  }
+  // Next: the facts on record. Tools she uses at OCTAVE, and the projects
+  // each tool built.
+  const same = (t: string) => t.toLowerCase() === name.toLowerCase() || t.toLowerCase().startsWith(`${name.toLowerCase()} `);
+  const atWork = octave.tools.some(same);
+  const built = buildLog.filter((b) => b.tools.some(same)).map((b) => (b.id === "build-ask-agent" ? "the Ask me agent on this site" : b.title.replace(/:.*$/, "")));
+  if (atWork || built.length) {
+    const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}` : xs[0]);
+    const parts = [atWork ? `Rachel uses ${name} in her role at OCTAVE, John Keells Holdings.` : "", built.length ? `${atWork ? "She also used it" : `Rachel used ${name}`} to build ${list(built.slice(0, 3))}.` : ""];
+    return { text: parts.filter(Boolean).join(" "), title: name, href: built.length && !atWork ? "/projects" : "/experience", label: built.length && !atWork ? "Projects" : "Experience" };
+  }
   const GROUP_LAYER: Record<string, string> = { think: "Thinking and problem solving", data: "Data engineering", ai: "AI and analysis", insight: "Insight", product: "Products", delivery: "Delivery" };
   const group = skillCloud.find((w) => w.name.toLowerCase() === name.toLowerCase())?.group;
   const layer = LAYERS.find((l) => l.tools.some((t) => t.toLowerCase() === name.toLowerCase())) ?? LAYERS.find((l) => group && l.layer === GROUP_LAYER[group]);
   const cap = site.about.skills.find((r) => r.tools.toLowerCase().includes(name.toLowerCase()));
   if (!layer && !cap) return null;
-  const parts = [
-    layer ? `${name} is part of Rachel's ${layer.layer.toLowerCase()} toolkit. ${layer.a}` : `${name} is part of Rachel's ${cap!.capability.toLowerCase()} work.`,
-    cap ? `Where it shows up: ${cap.where.toLowerCase()}.` : layer ? `Where it shows up: ${layer.where.toLowerCase()}.` : "",
-  ];
-  return { text: parts.join(" ").trim(), title: name, href: "/skills", label: "Skills" };
+  const area = layer ? layer.layer : cap!.capability;
+  const where = (cap?.where ?? layer?.where ?? "").toLowerCase();
+  const whereText = where === "every project" ? "She uses it in every project." : where === "everywhere" ? "She uses it across all her work." : where ? `She uses it in her ${where} work.` : "";
+  return { text: `${name} is part of Rachel's ${area} toolkit. ${whereText}`.trim(), title: name, href: "/skills", label: "Skills" };
 }
 
 // "Best skills", "top skills", "strongest": the ones she uses most, by the
@@ -340,7 +376,7 @@ export function respond(input: string, passages: Passage[]): Reply {
   if (/\b(best|top|strongest|main|key|core|most used|strengths?)\b.*\bskills?\b|\bskills?\b.*\b(best|top|strongest|most)\b/i.test(q)) return { kind: "answer", answer: topSkills() };
   // "Where has she used Python?", "does she know React": the toolkit row.
   if (/\b(use|used|uses|using|know|knows|experience (with|in)|skilled|good at|work with|worked with)\b/i.test(q) || q.split(" ").length <= 3) {
-    const sk = skillAnswer(q);
+    const sk = skillAnswer(q, passages);
     if (sk) return { kind: "answer", answer: sk };
   }
   const direct = answerFor(q, passages);
