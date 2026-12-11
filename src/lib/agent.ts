@@ -230,6 +230,7 @@ export function routeFor(h: Passage) {
   if (h.id.startsWith("story-")) return { href: `/use-cases/${h.id.split("-").slice(1, -1).join("-")}`, label: "the use case" };
   if (h.id.startsWith("stack-")) return { href: "/skills", label: "Skills" };
   if (h.id === "school-life") return { href: "/education", label: "Education" };
+  if (h.id.startsWith("writing")) return { href: "/writing", label: "Writing" };
   return ROUTE[h.section] ?? { href: "/", label: "the cover" };
 }
 

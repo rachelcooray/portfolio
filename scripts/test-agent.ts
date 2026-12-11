@@ -163,6 +163,12 @@ const cases: Case[] = [
   ["what are her top skills", "answer", "/skills"],
   ["Where has Rachel used TypeScript?", "answer"],
   ["Where has Rachel used Retrieval and ranking?", "answer"],
+  // Writing
+  ["what does she write about", "answer", "/writing"],
+  ["does she have a blog", "answer", "/writing"],
+  ["what is the ai sketchbook", "answer", "/writing"],
+  ["tell me about what just happened in ai", "answer", "/writing"],
+  ["where can I read her articles", "answer", "/writing"],
   // Second, unseen batch
   ["Can you tell me a bit about Rachel's background?", "answer"],
   ["what's she studying now", "answer"],

@@ -15,6 +15,7 @@ const TOC = [
   { n: "28", href: "/news", t: "In the news", d: "Westminster, IEEE, John Keells, the Daily FT and LMD." },
   { n: "29", href: "/skills", t: "Skills", d: "The toolkit, and where each capability shows up." },
   { n: "30", href: "/pictures", t: "In pictures", d: "Graduation, the research, on stage, awards and builds." },
+  { n: "31", href: "/writing", t: "Writing", d: "Hand-drawn explainers on AI: What Just Happened in AI and The AI Sketchbook." },
 ];
 
 export default function Cover() {

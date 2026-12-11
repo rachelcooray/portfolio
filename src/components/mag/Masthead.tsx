@@ -17,6 +17,7 @@ export const MAG_NAV = [
   { href: "/news", label: "In the news", n: "28" },
   { href: "/skills", label: "Skills", n: "29" },
   { href: "/pictures", label: "In pictures", n: "30" },
+  { href: "/writing", label: "Writing", n: "31" },
 ];
 
 export default function Masthead() {

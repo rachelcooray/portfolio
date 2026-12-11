@@ -52,6 +52,8 @@ export const sections: Section[] = [
 // IDENTITY
 // ---------------------------------------------------------------------
 
+import { writing } from "./writing";
+
 export const identity = {
   name: "Rachel Cooray",
   firstName: "Rachel",
@@ -79,6 +81,8 @@ export const identity = {
     { label: "LinkedIn", href: "https://www.linkedin.com/in/rachel-cooray-069034235/" },
     { label: "GitHub", href: "https://github.com/rachelcooray" },
     { label: "ORCID", href: "https://orcid.org/0009-0009-3192-2669" },
+    { label: "Google Scholar", href: "https://scholar.google.com/citations?user=et1P4LkAAAAJ" },
+    { label: "Medium", href: "https://medium.com/@rachelcooray" },
     { label: "CV", href: "/rachelcooray-cv.pdf" },
   ],
   orcid: "0009-0009-3192-2669",
@@ -1711,6 +1715,14 @@ export function buildMagazinePassages(): Passage[] {
   const add = (section: SectionId, id: string, title: string, text: string, keywords: string[] = []) =>
     p.push({ id, section, title, text, keywords });
 
+  add(
+    "work",
+    "writing-about",
+    "Writing about AI",
+    "Rachel writes short, hand-drawn explainers on AI on Medium. What Just Happened in AI explains the biggest AI story on Tuesdays and Thursdays. The AI Sketchbook follows a baker and a data scientist through one AI idea every Sunday. She also writes about the people and ideas behind modern computing and AI.",
+    ["write", "writes", "writing", "medium", "blog", "articles", "article", "sketchbook", "what just happened", "explainers", "posts"],
+  );
+  for (const w of writing.slice(0, 30)) add("work", `writing-${w.link.split("/").pop()}`, w.title, `${w.series === "Other articles" ? "An article" : `${w.series}, No. ${w.number}`}: ${w.title}. ${w.subtitle}`, ["writing", "medium", w.series.toLowerCase()]);
   add("work", "bio", "About Rachel", identity.bio, ["who", "about", "rachel", "background", "herself", "introduce"]);
   add("work", "magazine-intro", "What connects the work", `${magazine.useCasesHeadline} ${magazine.useCasesDeck} ${magazine.useCasesIntro}`, ["octave", "use cases", "value chain"]);
 
@@ -1962,6 +1974,13 @@ export const askFaqs = [
 // Answers the Ask agent gives to common typed questions. Not shown as
 // buttons. Same rule: facts from this file only, written short.
 export const askMore = [
+  {
+    q: "What does she write about?",
+    a: "Rachel writes short, hand-drawn explainers on AI on Medium: What Just Happened in AI, the biggest AI story explained on Tuesdays and Thursdays, and The AI Sketchbook, a baker, a data scientist and one AI idea every Sunday. She also writes about the people behind modern computing and AI.",
+    href: "/writing",
+    label: "Writing",
+    keywords: ["write", "writes", "writing", "medium", "blog", "articles", "article", "sketchbook", "what just happened", "explainers", "newsletter", "posts", "author"],
+  },
   {
     q: "School exams",
     a: "Yes, at St. Bridget's Convent, Colombo. GCE A/L 2022: Chemistry A, English A, Physics B, Combined Mathematics B. GCE O/L 2018: 9 As, including English Language, Mathematics, Science, Business and Accounting Studies and ICT.",

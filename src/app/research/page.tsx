@@ -62,6 +62,12 @@ export default function Research() {
             <a className="btn btn-line" href="https://github.com/rachelcooray/PCOS-Care">
               See the code
             </a>
+            <a className="btn btn-line" href="https://scholar.google.com/citations?user=et1P4LkAAAAJ">
+              Google Scholar
+            </a>
+            <a className="btn btn-line" href="https://orcid.org/0009-0009-3192-2669">
+              ORCID
+            </a>
           </div>
         </div>
       </div>

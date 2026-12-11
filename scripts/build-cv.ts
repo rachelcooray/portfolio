@@ -51,6 +51,8 @@ const contact = [
   "linkedin.com/in/rachel-cooray-069034235",
   "github.com/rachelcooray",
   `ORCID ${identity.orcid}`,
+  "Google Scholar: Rachel Cooray",
+  "medium.com/@rachelcooray",
   identity.domain,
 ];
 
