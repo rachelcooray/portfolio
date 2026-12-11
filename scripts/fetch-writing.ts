@@ -40,6 +40,8 @@ const decode = (s: string) =>
     .replace(/&nbsp;/g, " ")
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)));
 const text = (html: string) => decode(decode(html).replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+// The site never shows em dashes: turn any into a comma.
+const noDash = (t: string) => t.replace(/\s*\u2014\s*/g, ", ");
 const tag = (item: string, name: string) => item.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`))?.[1] ?? "";
 
 // Defensive: only AI, data and computing writing belongs here. Fiction never.
@@ -73,7 +75,7 @@ export function parse(xml: string): Post[] {
     const subtitle = (h4 && h4 !== title ? h4 : firstSentence).slice(0, 220);
     const cover = html.match(/<img[^>]+src="([^"]+)"/)?.[1] ?? null;
     const words = body.split(/\s+/).filter(Boolean).length;
-    posts.push({ link, title, subtitle, date, readMinutes: Math.max(1, Math.round(words / 230)), cover, series, number: m ? Number(m[2]) : null, tags });
+    posts.push({ link, title: noDash(title), subtitle: noDash(subtitle), date, readMinutes: Math.max(1, Math.round(words / 230)), cover, series, number: m ? Number(m[2]) : null, tags });
   }
   return posts;
 }
