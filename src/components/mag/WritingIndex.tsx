@@ -54,6 +54,7 @@ export default function WritingIndex({ posts }: { posts: WritingPost[] }) {
               {olderNews.map((p) => (
                 <li key={p.link}>
                   <a href={p.link} {...ext}>
+                    {p.cover ? <img className="w-thumb" src={p.cover} alt="" width={160} height={120} loading="lazy" decoding="async" /> : null}
                     <span className="w-meta">{no(p.number)}</span>
                     <span className="w-title-s">{p.title}</span>
                     <span className="w-meta">
@@ -95,11 +96,13 @@ export default function WritingIndex({ posts }: { posts: WritingPost[] }) {
             <h2 id="w-other">Other articles</h2>
             <p>The people and ideas behind modern computing and AI.</p>
           </header>
-          <ul className="w-list">
+          <ul className="w-grid">
             {other.map((p) => (
               <li key={p.link}>
-                <a href={p.link} {...ext}>
+                <a className="w-card" href={p.link} {...ext}>
+                  {p.cover ? <img src={p.cover} alt="" width={800} height={600} loading="lazy" decoding="async" /> : null}
                   <span className="w-title-s">{p.title}</span>
+                  {p.subtitle ? <span className="w-sub">{p.subtitle}</span> : null}
                   <span className="w-meta">
                     {fmt(p.date)}, {p.readMinutes} min read
                   </span>

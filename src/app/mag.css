@@ -912,3 +912,4 @@ button.robot .robot-say { display: block; }
 .w-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--line); background: var(--sand); }
 .writing-page a:focus-visible { outline: 2px solid var(--olive-2); outline-offset: 4px; }
 @media (max-width: 760px) { .w-lead { grid-template-columns: 1fr; } }
+.w-thumb { width: 96px; height: 72px; object-fit: cover; border: 1px solid var(--line); flex: none; }
