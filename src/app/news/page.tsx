@@ -59,7 +59,7 @@ function Stories({ items }: { items: (typeof press)[number][] }) {
 export default function News() {
   return (
     <div className="wrap page">
-      <PageHead folio="In the news, p. 28" title="Coverage of my work and teams." dek="Where my work and my teams have been written about." />
+      <PageHead folio="In the news, p. 28" title="Coverage of my work and teams." />
       <Stories items={all} />
     </div>
   );

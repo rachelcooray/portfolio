@@ -11,13 +11,13 @@ export const metadata: Metadata = {
 const PICS: Record<number, { src: string; alt: string; contain?: boolean }> = {
   0: { src: "/images/mag/pcos-showcase.webp", alt: "Rachel presenting PCOS Care to judges beside her research poster" },
   1: { src: "/images/mag/embrace-certificate.webp", alt: "Microsoft certificate of excellence for the regional hackathon, AI for Neurodiverse Learners, EMBRACE" },
-  3: { src: "/images/mag/best-prefect.webp", alt: "Newspaper photo of Rachel receiving the Best School Prefect of the Year award" },
+  3: { src: "/images/mag/best-prefect.webp", alt: "Newspaper photo of Rachel receiving the School Prefect of the Year award" },
 };
 
 export default function Achievements() {
   return (
     <div className="wrap page">
-      <PageHead folio="Achievements, p. 26" title="Awards and recognition." dek="Prizes and recognition I have been given." />
+      <PageHead folio="Achievements, p. 26" title="Awards and recognition." />
       <div className="cards">
         {achievements.map((a, i) => (
           <article key={a.id} className={i === 0 ? "card lead" : "card"}>

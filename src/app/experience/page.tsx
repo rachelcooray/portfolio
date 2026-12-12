@@ -16,7 +16,7 @@ export default function Experience() {
   const ladder = [...octave.roles, ...octave.earlier];
   return (
     <div className="wrap page exp">
-      <PageHead folio="Experience, p. 16" title="From intern to analyst." dek="Analytics, AI, product and people. The roles that shaped the work, newest first." />
+      <PageHead folio="Experience, p. 16" title="From intern to analyst." dek="My roles, newest first." />
 
       <section className="split" aria-labelledby="exp-octave">
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
@@ -83,6 +83,9 @@ export default function Experience() {
 
       <section className="split" aria-labelledby="exp-lsa">
         <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <a href="https://www.londonsuccessacademy.com" aria-label="London Success Academy website">
+            <img loading="lazy" decoding="async" src="/images/logo-lsa.png" alt="London Success Academy" width={192} height={192} style={{ width: 72, height: 72, borderRadius: 6 }} />
+          </a>
           <h2 className="sec-title" id="exp-lsa">
             {londonSuccessAcademy.title}
           </h2>

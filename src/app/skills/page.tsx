@@ -17,7 +17,7 @@ export default function Skills() {
   const layers = [thinkingLayer, ...[...toolkitStack].reverse()];
   return (
     <div className="wrap page skills-page">
-      <PageHead folio="Skills, p. 29" title="Tools and capabilities, and where each was applied." dek="How I think first, then the tools, from the foundations up, with where each one was used." />
+      <PageHead folio="Skills, p. 29" title="Tools and capabilities, and where each was applied." dek="The tools I use, and where I used each one." />
 
       <section className="sk-glance" aria-labelledby="cloud-title">
         <div className="sk-glance-copy">
@@ -40,7 +40,6 @@ export default function Skills() {
             <li key={l.layer} className="sk-layer">
               <div className="sk-layer-name">
                 <h3>{l.layer}</h3>
-                <p className="sk-q">{l.q}</p>
                 <p className="sk-a">{l.a}</p>
               </div>
               <ul className="sk-tools">

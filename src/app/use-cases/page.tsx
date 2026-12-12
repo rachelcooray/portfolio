@@ -5,7 +5,7 @@ import ValueChain from "@/components/mag/ValueChain";
 import { magazine } from "@/content/content";
 
 export const metadata: Metadata = {
-  title: "From the factory production line to the outlet shelves",
+  title: "Use cases",
   description: "The AI and analytics use cases I own at OCTAVE, and my part in each.",
 };
 

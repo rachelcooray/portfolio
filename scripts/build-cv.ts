@@ -57,14 +57,14 @@ const contact = [
 ];
 
 const summary =
-  "Analyst, Data and AI at OCTAVE, John Keells Holdings, where I own 6 AI and analytics use cases across the FMCG value chain, from the analysis and solution design to the business using them. First Class Computer Science graduate from the University of Westminster, published researcher at IEEE ICAHS 2025, and co-founder of Layer1 Studio.";
+  "Analyst, Data and AI at OCTAVE, John Keells Holdings, where I own 6 AI and analytics use cases for the FMCG business, from the analysis and solution design to the business using them. First Class Computer Science graduate from the University of Westminster, published researcher at IEEE ICAHS 2025, and co-founder of Layer1 Studio.";
 
 const analyst = octave.roles[0];
 const useCases = magazine.useCases.map((u) => ({ code: u.code, stage: u.stage, name: u.name, line: firstSentence(u.line) }));
 const roleBullets = [
   "Coordinate data science and engineering teams to turn business requirements into working solutions, managing plans, sprints, RAID logs and priorities.",
   "Work directly with sales, finance, area and regional management, and present findings and progress to senior stakeholders.",
-  "Design measurement with pilot and control comparisons where possible, separating association from proven impact.",
+  "Measure impact with pilot and control comparisons, or before and after numbers when a pilot isn't possible.",
 ];
 
 // What a recruiter needs: the role, the use cases, research, the degree,
@@ -137,7 +137,7 @@ const entry = (it: Item) =>
 // the QR on page 1; the toolkit, recognition and the robot again on page 2.
 const tools = [thinkingLayer, ...[...toolkitStack].reverse()];
 // Short, scannable lines for the magazine CV. The ATS CV keeps the full text.
-const INTRO = ["Analyst, Data and AI at OCTAVE, John Keells Holdings.", "Own 6 AI and analytics use cases across the FMCG value chain.", "First Class BSc Computer Science, University of Westminster.", "Published at IEEE ICAHS 2025. Co-founder, Layer1 Studio."];
+const INTRO = ["Analyst, Data and AI at OCTAVE, John Keells Holdings.", "Own 6 AI and analytics use cases for the FMCG business.", "First Class BSc Computer Science, University of Westminster.", "Published at IEEE ICAHS 2025. Co-founder, Layer1 Studio."];
 const OCTAVE_SHORT = ["Own each use case from analysis and solution design to adoption.", "Coordinate data science and engineering teams, sprints and priorities.", "Present findings to sales, finance and senior management.", "Measure impact with pilot and control comparisons.", "Promoted from intern to associate to analyst."];
 const BEYOND_SHORT = ["Head Prefect and School Prefect of the Year, 2020.", "Volunteer: John Keells Foundation, City of Dreams, Project Uplift.", "Customer service at UNIQLO, TK Maxx and EG On The Move.", "Student support at Clear Links; Sunday school teacher."];
 const folio = (left: string, n: string) => `<div class="folio"><span>${left}</span><span>${n} / 02</span></div>`;

@@ -8,7 +8,7 @@ import { magazine } from "@/content/content";
 // and the site comes into view. Shown once per visit on the cover page (the
 // head script in layout.tsx decides), and again whenever someone asks for it.
 const LINES = [
-  ["From the factory production line to the outlet shelves", "04"],
+  ["Use cases", "04"],
   ["PCOS Care", "12"],
   ["Projects", "14"],
   ["Experience", "16"],

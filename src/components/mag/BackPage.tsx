@@ -14,7 +14,7 @@ export default function BackPage() {
               <span className="kicker">Contact</span>
             </span>
             <h2 className="back-line">Write to me about a role, a project or research.</h2>
-            <p className="back-sub">I welcome conversations about AI and analytics, research collaboration and guest lectures.</p>
+            <p className="back-sub">I'm happy to talk about AI and analytics work, research or a guest lecture.</p>
             <ContactForm fallbackEmail={identity.email} />
           </div>
           <div className="back-links">

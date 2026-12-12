@@ -107,7 +107,7 @@ export const selectedWork: WorkCard[] = [
   {
     id: "work-octave",
     kicker: "OCTAVE, John Keells Holdings",
-    title: "6 use cases across the FMCG value chain",
+    title: "6 use cases for the FMCG business",
     body: "Production planning, dispatch, replenishment, distributor margins and targets, and weather. The analysis has to be sound and the business has to use it.",
     href: "/case-studies/octave",
     linkLabel: "Read the case study",
@@ -126,7 +126,7 @@ export const selectedWork: WorkCard[] = [
     id: "work-layer1",
     kicker: "Co-founder and Developer",
     title: "Layer1 Studio",
-    body: "Web and mobile products for small businesses, from rough brief to shipped product.",
+    body: "Web and mobile products for small businesses, written, built and launched.",
     href: "/case-studies/layer1",
     linkLabel: "Read the case study",
     side: "right",
@@ -275,7 +275,7 @@ export const octave = {
   company: "OCTAVE, John Keells Holdings",
   logo: "/images/logo-octave.jpeg",
   meta: "Colombo, Sri Lanka. Promoted from intern to associate to analyst.",
-  own: "I work across enterprise data and AI initiatives within the FMCG business, connecting data science, engineering and commercial stakeholders to deliver analytics-driven solutions. I own 6 use cases across the value chain, from the analysis and the solution design to the problem solving along the way: production planning, Permanent Dispatch Planning, the Distributor Replenishment System, Ice Cream Distributor Margins, Beverages Distributor Margins, and weather and sales.",
+  own: "I own 6 AI and analytics use cases for the FMCG business. I work with the data science and engineering teams, and present findings to sales, finance and senior management. I own 6 use cases for the FMCG business. I do the analysis, the solution design and the problem solving along the way: production planning, Permanent Dispatch Planning, the Distributor Replenishment System, Ice Cream Distributor Margins, Beverages Distributor Margins, and weather and sales.",
   useCases: [
     {
       code: "DRS",
@@ -324,7 +324,7 @@ export const octave = {
       body: "I help prepare answers to challenging questions and shape slides that lead with the finding.",
     },
     {
-      title: "Reasoning on record",
+      title: "Decision logs",
       body: "Decision logs, process maps and problem statements.",
     },
     {
@@ -341,15 +341,14 @@ export const octave = {
       dateRange: "Jul 2026 to present",
       location: "Colombo, hybrid",
       details: [
-        "Owning 6 AI and analytics use cases across the FMCG value chain.",
-        "Coordinating data science and engineering teams to translate business requirements into implementable solutions.",
-        "Managing project plans, sprint activities, RAID logs, dependencies and delivery priorities.",
+        "Owning 6 AI and analytics use cases for the FMCG business.",
+        "Coordinate data science and engineering teams, sprints and priorities.",
+        "Run project plans, sprints and RAID logs.",
         "Working directly with business stakeholders, including sales, finance, area and regional management.",
-        "Preparing presentations and communicating progress, findings and challenges to senior stakeholders.",
+        "Present findings to sales, finance and senior management.",
         "Developing problem statements, process maps, decision logs and requirements documentation.",
         "Supporting validation of data, model outputs, dashboards and business reporting.",
-        "Designing measurement approaches using pilot and control comparisons where possible and before and after analysis where appropriate.",
-        "Evaluating operational indicators and commercial outcomes while distinguishing association from proven impact.",
+        "Measure impact with pilot and control comparisons, or before and after numbers when a pilot isn't possible.",
       ],
     },
     {
@@ -404,14 +403,14 @@ export const layer1 = {
   dateRange: "Dec 2025 to present",
   location: "Colombo, Sri Lanka and London, UK, part-time",
   description:
-    "I co-founded Layer1 Studio and build web and mobile products for small businesses, from shaping a brief to shipping and maintaining it.",
+    "I co-founded Layer1 Studio and build web and mobile products for small businesses, I write the brief, build it, launch it and keep it running.",
   details: [
     "Work with clients to understand their needs and define project requirements.",
     "Develop websites and mobile applications.",
-    "Contribute to interface design, application architecture and backend integration.",
-    "Coordinate development and deployment, and support maintenance and iterative improvements.",
+    "Design screens, plan the app structure and connect the backend.",
+    "Coordinate development and deployment, and keep client apps running and improve them after launch.",
     "Mentor interns and involve them in live client projects.",
-    "Contribute to business development and the growth of the studio.",
+    "Help bring in new work for the studio.",
   ],
   builtFor: [
     "Fitness",
@@ -432,10 +431,9 @@ export const londonSuccessAcademy: Role = {
   dateRange: "Sep 2025 to Oct 2025",
   location: "Remote, United Kingdom",
   details: [
-    "Developed scalable data pipelines that turned raw clickstream and transaction data into structured datasets for business intelligence and behavioural analytics.",
-    "Built ETL pipelines on Google Cloud Platform for clickstream and transaction data.",
+    "Built ETL pipelines on Google Cloud for clickstream and transaction data.",
     "Scaled processing with PySpark and optimised storage with Parquet partitioning.",
-    "Produced revenue, daily active user and conversion funnel insights.",
+    "Built reports on revenue, daily active users and conversion funnels.",
   ],
 };
 
@@ -463,7 +461,7 @@ export const orgLinks = [
 ];
 
 // What the customer service and support roles taught.
-export const peopleSkills = ["Customer care", "Active listening", "Patience under pressure", "Clear communication", "Resolving problems", "Teamwork", "Adapting to each person"];
+export const peopleSkills = ["Customer service", "Clear communication", "Teamwork"];
 
 export const otherRoles: Role[] = [
   {
@@ -475,7 +473,7 @@ export const otherRoles: Role[] = [
     location: "London",
     photo: "/images/mag/uniqlo.webp",
     photoAlt: "Rachel at UNIQLO, folding clothes on a display table",
-    details: ["Customer care: friendly, patient and quick to help on a busy London shop floor.", "Matched customers to the right products, sizes and fits.", "Kept displays to UNIQLO's visual merchandising standards.", "Strong team player in a fast-paced store."],
+    details: ["Helped customers find the right products, sizes and fits.", "Kept displays to UNIQLO's visual merchandising standards.", "Worked the shop floor and fitting rooms with the team."],
   },
   {
     id: "role-eg",
@@ -484,7 +482,7 @@ export const otherRoles: Role[] = [
     logo: "/images/logo-eg-on-the-move.png",
     dateRange: "Jan 2025 to Sep 2025",
     location: "Enfield",
-    details: ["Warm, efficient service for a steady stream of customers.", "Resolved customer queries and issues calmly.", "Accurate point of sale transactions.", "Kept inventory organised and stock up to date."],
+    details: ["Served customers at the till and resolved their queries.", "Handled point of sale transactions.", "Kept inventory organised and stock up to date."],
   },
   {
     id: "role-clear-links",
@@ -493,7 +491,7 @@ export const otherRoles: Role[] = [
     logo: "/images/logo-clear-links.png",
     dateRange: "Oct 2024 to Apr 2025",
     location: "London",
-    details: ["Supported university students with notes and academic work.", "Adapted support to a diverse range of students and needs.", "Gave practical help in lectures and tutorials.", "Organised materials and schedules."],
+    details: ["Took notes for university students in lectures and tutorials.", "Supported students with different needs.", "Organised materials and schedules."],
   },
   {
     id: "role-tkmaxx",
@@ -504,7 +502,7 @@ export const otherRoles: Role[] = [
     location: "Stratford",
     photo: "/images/mag/tkmaxx.webp",
     photoAlt: "Rachel at TK Maxx, wearing a headset, folding children's clothes",
-    details: ["Created a positive, welcoming shopping experience.", "Kept shelves stocked and products easy to find.", "Set up displays to store standards.", "Handled transactions and supported the team across the store."],
+    details: ["Helped customers on the shop floor and at the till.", "Kept shelves stocked and products easy to find.", "Set up displays to store standards."],
   },
 ];
 
@@ -602,7 +600,7 @@ export const buildLog: BuildEntry[] = [
 // [CONFIRM] which tools were used at work and which were explored.
 export const skills: { category: string; work: string[]; explored: string[] }[] = [
   { category: "Languages", work: ["Python", "SQL", "JavaScript", "Dart"], explored: [] },
-  { category: "Data and AI", work: ["PySpark", "Databricks", "Power BI"], explored: ["scikit-learn", "pandas", "RAG pipelines"] },
+  { category: "Data and AI", work: ["PySpark", "Databricks", "Power BI"], explored: ["RAG pipelines"] },
   { category: "Web and mobile", work: ["React", "Node.js", "Flutter"], explored: [] },
   { category: "Cloud and tools", work: ["GCP", "Git and GitHub", "Excel"], explored: [] },
 ];
@@ -619,7 +617,7 @@ export const teaching = {
       title: "Sunday School Class Teacher",
       institution: "St. Mary's Church, Dehiwala",
       dateRange: "Aug 2022 to Aug 2024",
-      summary: "Taught children from pre-school to age 8. Adapted teaching to different learning needs, built a positive, inclusive classroom, and wrote lesson plans and learning materials.",
+      summary: "Taught children from pre-school to age 8. Adapted lessons to different learning needs and wrote lesson plans and learning materials.",
     },
     {
       id: "teaching-student-support",
@@ -652,7 +650,7 @@ export const volunteer = {
       imageAlt: "Poster for This Is Lenny Jay's Michael, the tribute concert",
       credit: "Event poster, City of Dreams Sri Lanka",
       creditUrl: "https://www.seylan.lk/seylan-cards-partners-with-cinnamon-city-of-dreams-to-unveil-lenny-jays-michael-relive-the-legend",
-      event: "This Is Michael, Lenny Jay",
+      event: "This Is Lenny Jay's Michael",
       title: "Event Volunteer",
       organization: "City of Dreams",
       dateRange: "Nov 2026",
@@ -744,7 +742,7 @@ export const achievements: Recognition[] = [
     title: "Hackathon finalist, Generative AI for Neurodiversity",
     organization: "Microsoft EMBRACE Employee Resource Group",
     year: "2024",
-    summary: "Contributed to a chatbot prototype designed to guide and support people newly diagnosed with neurodiverse conditions.",
+    summary: "Contributed to a chatbot prototype a prototype for people newly diagnosed with neurodiverse conditions.",
   },
   {
     id: "achievement-scholarship",
@@ -948,7 +946,7 @@ export const workCases: WorkCase[] = [
     question: "How can dispatch planning be improved while reducing transport costs?",
     summary: "Supports permanent dispatch planning through a more structured, data-driven approach to distribution decisions.",
     contribution: "Business requirements, delivery coordination, process understanding and validation.",
-    diagram: ["Distribution requirements", "Operational constraints", "Dispatch plan", "Lower lorry costs"],
+    diagram: ["Distribution requirements", "Operational constraints", "Dispatch plan", "Lower truck costs"],
     challenge: "Improving distribution planning while minimising lorry costs.",
     context: "Dispatch decisions balance distribution requirements against operational constraints and transport cost.",
     approach: ["A more structured, data-driven approach to dispatch and distribution decisions."],
@@ -1048,7 +1046,7 @@ export const site = {
     { year: "2026", text: "Analyst role, co-founded Layer1.Studio, and research, technology and community work." },
   ],
   closing: {
-    title: "Curiosity is where it starts. Building is where it starts to work.",
+    title: "I turn business problems into AI and analytics tools people use.",
     text: "I'm interested in people, ideas and opportunities that bring technology and meaningful problems together.",
   },
   about: {
@@ -1063,7 +1061,7 @@ export const site = {
     principles: [
       { title: "Understand before building", text: "Good solutions begin with understanding the problem, the people affected and the environment the solution must work in." },
       { title: "Think across disciplines", text: "Technology, business, design, research and human behaviour are connected. I enjoy bringing these perspectives together." },
-      { title: "Build with purpose", text: "I value practical outcomes, not technology for its own sake. A solution should be useful, understandable and sustainable." },
+      { title: "Build with purpose", text: "I value practical outcomes, not technology for its own sake. It is a screening aid, not a diagnostic tool." },
       { title: "Keep learning", text: "I want to keep a broad foundation while developing genuine depth in areas that can make a difference." },
     ],
     direction: {
@@ -1477,7 +1475,7 @@ export const coreAchievements = [
     title: "Hackathon Finalist, Generative AI for Neurodiversity",
     org: "Microsoft EMBRACE Employee Resource Group",
     year: "2024",
-    text: "Contributed to a chatbot prototype designed to guide and support people newly diagnosed with neurodiverse conditions.",
+    text: "Contributed to a chatbot prototype a prototype for people newly diagnosed with neurodiverse conditions.",
     image: null,
     imageAlt: "",
     w: 0,
@@ -1491,7 +1489,7 @@ export const coreAchievements = [
     year: "2020",
     text: "Recognised for youth leadership while serving as Head Prefect of St. Bridget's Convent.",
     image: "/images/photos/best-prefect-clipping.png",
-    imageAlt: "Newspaper clipping: Best School Prefect of the Year, Rachel Naadia Cooray, receiving her award",
+    imageAlt: "Newspaper clipping: School Prefect of the Year, Rachel Naadia Cooray, receiving her award",
     w: 598,
     h: 390,
     link: "https://www.ft.lk/Front-Page/WIM-NYSC-recognise-youth-with-New-Generation-Awards/44-711214",
@@ -1628,20 +1626,20 @@ export const magazine = {
   issue: "Issue 01",
   issueDate: "November 2026",
   strap: "Data, AI, Business, People",
-  coverHeadline: "Applying AI and analytics to business decisions.",
+  coverHeadline: "I own 6 AI and analytics use cases for the FMCG business at OCTAVE, John Keells Holdings.",
   coverDeck: "Analyst, Data and AI at OCTAVE, John Keells Holdings. Published researcher and co-founder of Layer1 Studio.",
-  useCasesHeadline: "From the factory production line to the outlet shelves.",
+  useCasesHeadline: "The 6 use cases I own at OCTAVE.",
   useCasesDeck: "The AI and analytics use cases I own at OCTAVE, and my part in each.",
   footerLine: "Rachel Cooray. Analyst, Data and AI. Colombo, Sri Lanka.",
-  pullQuote: "The most interesting problems rarely sit within one discipline.",
+  pullQuote: "My work sits between data science, engineering and the commercial teams.",
   cover: {
-    story: { kicker: "Cover story", title: "Data and AI, put to work across the FMCG value chain.", dek: "The 6 AI and analytics use cases I own at OCTAVE, John Keells Holdings, from the factory to the outlet shelf." },
+    story: { kicker: "Cover story", title: "The 6 use cases I own at OCTAVE.", dek: "The 6 AI and analytics use cases I own at OCTAVE, John Keells Holdings: production planning, dispatch, distributor ordering, two distributor margin schemes and weather." },
     research: { kicker: "Research", title: "PCOS Care, from final year project to IEEE ICAHS 2025." },
-    ask: { kicker: "New this issue", title: "Ask me anything. An agent that answers from my own work, and shows its source." },
+    ask: { kicker: "New this issue", title: "Ask about my work. The agent only quotes what I've published, with the source." },
     alsoInside: "A First Class at Westminster, Head Prefect, 2020, Volunteering with the John Keells Foundation, Project Uplift",
   },
   useCasesIntro:
-    "As Analyst, Data and AI at OCTAVE, John Keells Holdings, I own 6 use cases across the value chain, from the analysis and the solution design to the problem solving along the way, working with data science, engineering and the commercial teams who use the results. Each one asks the same question in a different place: is the distributor being asked for the right thing, and rewarded for the right reason?",
+    "As Analyst, Data and AI at OCTAVE, John Keells Holdings, I own 6 use cases for the FMCG business. I do the analysis, the solution design and the problem solving along the way, working with data science, engineering and the commercial teams who use the results. Each one asks the same question in a different place: is the distributor being asked for the right thing, and rewarded for the right reason?",
   chain: [
     { stage: "Factory", icon: "factory", label: "Production planning" },
     { stage: "Dispatch", icon: "truck", label: "Permanent Dispatch Planning" },
@@ -1669,7 +1667,7 @@ export const magazine = {
     },
     {
       id: "drs",
-      headline: "What to order, and when: data-driven ordering decisions for distributors.",
+      headline: "What to order, and when: ordering for distributors based on what they sell.",
       code: "DRS",
       stage: "Distributor",
       name: "Distributor Replenishment System",
@@ -1678,7 +1676,7 @@ export const magazine = {
     },
     {
       id: "icdm",
-      headline: "Setting appropriate targets that balance incentive payout against incremental volume.",
+      headline: "Setting targets so the bonus paid matches the extra volume sold.",
       code: "ICDM",
       stage: "Distributor",
       name: "Ice Cream Distributor Margins",
@@ -1687,27 +1685,27 @@ export const magazine = {
     },
     {
       id: "bevdm",
-      headline: "Linking margin to performance: balancing payout against the extra volume it brings.",
+      headline: "Paying distributor margin for the extra volume it brings.",
       code: "BevDM",
       stage: "Distributor",
       name: "Beverages Distributor Margins",
-      line: "Beverage distributors used to earn a mostly fixed margin, whether they pushed hard or not. Now part of it is paid only when they beat target, with an extra bonus tied to a second condition that can rotate to whichever measure needs lifting next. Targets are set by a model, so pay is earned rather than given away.",
-      part: "I track who qualifies each month, watch for payments that reward catching up rather than genuine growth, and weigh the extra volume against what the bonus costs. The tracking feeds the weekly governance calls with the business.",
+      line: "Beverage distributors used to earn a mostly fixed margin, whether they pushed hard or not. Now part of it is paid only when they beat target, with an extra bonus tied to a second condition that can rotate to whichever measure needs lifting next. Targets are set by a model.",
+      part: "I track who qualifies each month, watch for payments that reward catching up rather than growth, and weigh the extra volume against what the bonus costs. The tracking feeds the weekly governance calls with the business.",
     },
     {
       id: "weather",
-      headline: "Using expected weather, favourable or unfavourable, to set fairer targets.",
+      headline: "Using expected weather to set fairer targets.",
       code: "Weather",
       stage: "Market",
       name: "Weather and sales",
-      line: "Ice cream and drinks sell far more on hot, dry days. This puts each distributor's sales beside the weather in their own area, expected against actual, so a hit or a miss can be read as performance or as weather. It separates luck from effort, spots demand that wasn't captured, and points to fairer, weather-aware targets next.",
-      part: "I own it: the analysis, turning weather and sales into a clear story for each distributor, and the problem solving that leads to the next phase.",
+      line: "Ice cream and drinks sell far more on hot, dry days. This puts each distributor's sales beside the weather in their own area, expected against actual, so a hit or a miss can be read as performance or as weather. It shows how much of a distributor's result was the weather, where demand was missed, and what the next targets should be.",
+      part: "I own it: the analysis, explaining each distributor's weather and sales results, and working out the next phase.",
     },
   ] as MagUseCase[],
-  measureQuote: "Operational indicators first, then commercial outcomes, always separating association from proven impact.",
-  delivery: ["Problem statement", "Requirements", "Build with data science and engineering", "Validate", "Measure", "Govern with the business"],
+  measureQuote: "I check the operational numbers first, then the commercial results. I only call it impact when a pilot and control comparison shows it, not when two numbers just move together.",
+  delivery: ["Problem statement", "Requirements", "Build with data science and engineering", "Validate", "Measure", "Review with the business in regular calls"],
   confidentiality: "OCTAVE work is shown without confidential data, client information or results.",
-  backPage: "Curiosity is where it starts. Building is where it starts to work.",
+  backPage: "I turn business problems into AI and analytics tools people use.",
 };
 
 export function buildMagazinePassages(): Passage[] {
@@ -1753,10 +1751,10 @@ export function buildMagazinePassages(): Passage[] {
 // How the work starts, before any tool. Shown first on the Skills page.
 export const thinkingLayer = {
   q: "Where does the work start?",
-  a: "With the problem, not the tool. I start with the people affected and the decision they need to make, then choose the data and the technology.",
+  a: "I start with the people affected and the decision they need to make, then choose the data and the technology.",
   layer: "Thinking and problem solving",
   where: "Every project",
-  tools: ["Problem framing", "Problem statements", "Process mapping", "Requirements", "Decision logs", "Measurement design", "Thinking across disciplines"],
+  tools: ["Problem framing", "Problem statements", "Process mapping", "Requirements", "Decision logs", "Measurement design"],
 };
 
 // The toolkit as a stack, foundations at the bottom. Only tools listed in
@@ -1764,10 +1762,10 @@ export const thinkingLayer = {
 export const toolkitStack = [
   { q: "And getting it used?", a: "Requirements, plans and people. That is most of the job at OCTAVE.", layer: "Delivery", where: "Professional", tools: ["Agile", "PMO", "Requirements", "Stakeholder management", "Process mapping", "Presentations"] },
   { q: "When does it become a product?", a: "When it ships: web and mobile apps through Layer1 Studio and my own builds.", layer: "Products", where: "Professional and projects", tools: ["React", "Node.js", "Flutter", "APIs", "Git and GitHub"] },
-  { q: "How do people actually see it?", a: "Dashboards and KPIs the business can act on, not just read.", layer: "Insight", where: "Professional", tools: ["Power BI", "Excel", "KPI development", "Commercial analysis"] },
-  { q: "And the models?", a: "Machine learning and statistics, tested hardest in research like PCOS Care.", layer: "AI and analysis", where: "Research and projects", tools: ["Machine learning", "Statistics", "scikit-learn", "pandas", "Model evaluation", "GenAI", "RAG pipelines"] },
+  { q: "How do people actually see it?", a: "Dashboards and KPIs in Power BI and Excel.", layer: "Insight", where: "Professional", tools: ["Power BI", "Excel", "KPI development", "Commercial analysis"] },
+  { q: "And the models?", a: "Machine learning and statistics, used most in my PCOS Care research.", layer: "AI and analysis", where: "Research and projects", tools: ["Machine learning", "Statistics", "scikit-learn", "pandas", "Model evaluation", "GenAI", "RAG pipelines"] },
   { q: "How does the data get ready?", a: "Pipelines: Spark on Databricks at work, and ETL on Google Cloud before that.", layer: "Data engineering", where: "Professional", tools: ["PySpark", "Databricks", "Delta Lake", "ETL", "GCP"] },
-  { q: "What sits underneath everything?", a: "The languages. Everything else on this page is built on them.", layer: "Languages", where: "Everywhere", tools: ["Python", "SQL", "JavaScript", "Dart"] },
+  { q: "What sits underneath everything?", a: "Languages.", layer: "Languages", where: "Everywhere", tools: ["Python", "SQL", "JavaScript", "Dart"] },
 ];
 
 // One story per use case: problem, solution, how analytics helps, business
@@ -1790,12 +1788,10 @@ export const useCaseStories: Record<string, UseCaseStory> = {
     analytics: [
       "Tests a schedule in the twin before it runs on the factory lines.",
       "Weighs keeping products available against the cost of holding stock, instead of treating them as separate goals.",
-      "Turns a planner's trade-off into a recommendation that can be checked and explained.",
     ],
     value: [
       "Fewer products running out of stock.",
       "Less working capital tied up in finished goods.",
-      "Schedules that can be reasoned about, not just inherited.",
     ],
     role: [
       "I own the use case: the analysis, shaping the solution with the data science team, and solving the problems that come up between the model and the factory floor.",
@@ -1812,12 +1808,11 @@ export const useCaseStories: Record<string, UseCaseStory> = {
       "Feeds the delivery days into replenishment, so orders are sized for the days they will actually arrive.",
     ],
     value: [
-      "Lower lorry costs through planned, fuller trips.",
+      "Lower truck costs through planned, fuller trips.",
       "Predictable deliveries that distributors can plan their stock around.",
-      "A shared plan the business and distributors can both hold each other to.",
     ],
     role: [
-      "I measure adherence to the plan, chase down off-plan deliveries, and bring what I find to the business so the plan and the trucks stay aligned.",
+      "I measure adherence to the plan, chase down off-plan deliveries, and bring what I find to the business so the trucks follow the plan.",
     ],
   },
   drs: {
@@ -1832,9 +1827,8 @@ export const useCaseStories: Record<string, UseCaseStory> = {
       "Simulates proposed rule changes on past orders before they reach the business.",
     ],
     value: [
-      "The right products in the right freezer, with fewer stock-outs and less overstock.",
+      "Fewer stock-outs and less overstock in distributors' freezers.",
       "Orders that follow sales instead of habit.",
-      "Rule changes tested on evidence before they are rolled out.",
     ],
     role: [
       "I compare recommendations with actual orders, track stock against freezer capacity, and run the feedback pilot that asks distributors why they changed an order.",
@@ -1843,7 +1837,7 @@ export const useCaseStories: Record<string, UseCaseStory> = {
   },
   icdm: {
     problem:
-      "Ice cream distributors can earn monthly bonuses on top of their margin for hitting targets on sales, product mix, outlet coverage and range. A bonus only works if it is paid by the rules, rewards effort rather than clever timing, and is measured against a target that is fair.",
+      "Ice cream distributors can earn monthly bonuses on top of their margin for hitting targets on sales, product mix, outlet coverage and range. A bonus should go to distributors who sold more, not to ones who timed their buying to land just above a threshold.",
     solution:
       "A monitoring view that checks who was paid against the rules and whether the bonuses are changing behaviour, alongside a model that sets each distributor's monthly target from past sales adjusted for seasonality, a fair share of the business unit's total and a small stretch.",
     analytics: [
@@ -1852,9 +1846,8 @@ export const useCaseStories: Record<string, UseCaseStory> = {
       "Re-maps sales history when territories change, so no distributor is judged on sales that are no longer theirs, and stops the run if any total moves.",
     ],
     value: [
-      "Incentive money that rewards genuine performance.",
-      "Targets distributors and the business can both accept as fair.",
-      "Early warning when a scheme is being worked around.",
+      "Bonuses paid for extra sales.",
+      "Spotting patterns like landing just above a threshold every month.",
     ],
     role: [
       "I built the monitoring that spots gaming patterns.",
@@ -1869,11 +1862,10 @@ export const useCaseStories: Record<string, UseCaseStory> = {
     analytics: [
       "Tracks which distributors qualify each month and why.",
       "Weighs the extra volume against what the bonus costs.",
-      "Watches for payments that reward catching up after a dip rather than genuine growth, which shaped the proposal for guardrails.",
+      "Watches for payments that reward catching up after a dip rather than growth, which shaped the proposal for guardrails.",
     ],
     value: [
-      "A margin that gives distributors a reason to push, and to push on what the business needs.",
-      "A second condition that can rotate to whichever measure needs lifting next.",
+      "A margin that rewards distributors for selling more of what the business needs.",
       "Evidence for the business on whether the scheme is worth what it costs.",
     ],
     role: [
@@ -1892,12 +1884,11 @@ export const useCaseStories: Record<string, UseCaseStory> = {
       "Very large misses are flagged as operational problems, not weather effects.",
     ],
     value: [
-      "Rewards that go to genuine performance.",
       "Missed sales opportunities made visible.",
       "A path to weather-aware targets that are fairer and more realistic.",
     ],
     role: [
-      "I own the use case: the analysis, turning weather and sales into a clear story for each distributor, and the problem solving that leads to the next phase.",
+      "I own the use case: the analysis, explaining each distributor's weather and sales results, and working out the next phase.",
     ],
   },
 };
@@ -1964,7 +1955,7 @@ export const askFaqs = [
   },
   {
     q: "What does she do at OCTAVE?",
-    a: "She owns 6 AI and analytics use cases across the FMCG value chain, from production planning and dispatch to distributor replenishment, margins and weather. She takes each one from analysis and solution design through to the business using it.",
+    a: "She owns 6 AI and analytics use cases for the FMCG business: production planning, dispatch, distributor ordering, two distributor margin schemes and weather. For each one she does the analysis and solution design, and works with the business until they use it.",
     href: "/use-cases",
     label: "Use cases",
     keywords: ["octave", "john keells", "jkh", "use cases", "analyst", "fmcg"],
@@ -1997,14 +1988,14 @@ export const askMore = [
   },
   {
     q: "Layer1 Studio",
-    a: "Layer1 Studio is a web and mobile development venture Rachel co-founded in December 2025. She builds websites and apps for small businesses, from shaping the brief to shipping and maintaining them, and mentors interns on live client projects.",
+    a: "Layer1 Studio is a web and mobile development venture Rachel co-founded in December 2025. She builds websites and apps for small businesses, writing the brief, building, launching and keeping them running, and mentors interns on live client projects.",
     href: "/projects",
     label: "Projects",
     keywords: ["layer1", "layer", "studio", "venture", "startup", "founder", "founded", "freelance", "websites", "web dev", "web development", "side business", "company"],
   },
   {
     q: "Current role",
-    a: "Analyst, Data and AI at OCTAVE, John Keells Holdings, since July 2026, after moving from intern to associate to analyst. She owns 6 AI and analytics use cases across the FMCG value chain.",
+    a: "Analyst, Data and AI at OCTAVE, John Keells Holdings, since July 2026, after moving from intern to associate to analyst. She owns 6 AI and analytics use cases for the FMCG business.",
     href: "/experience",
     label: "Experience",
     keywords: ["current", "currently", "role", "title", "position", "now", "employer", "works", "where does she work"],
@@ -2025,7 +2016,7 @@ export const askMore = [
   },
   {
     q: "Leadership",
-    a: "Leadership runs through her record: Head Prefect of St. Bridget's Convent and School Prefect of the Year in 2020. At work she owns 6 use cases from analysis to adoption, co-founded Layer1 Studio and mentors its interns.",
+    a: "Leadership runs through her record: Head Prefect of St. Bridget's Convent and School Prefect of the Year in 2020. At work she owns 6 AI and analytics use cases, co-founded Layer1 Studio and mentors its interns.",
     href: "/education",
     label: "Education",
     keywords: ["leader", "leadership", "led", "lead", "manage", "management", "mentor", "prefect", "captain", "head prefect"],
@@ -2039,7 +2030,7 @@ export const askMore = [
   },
   {
     q: "Why hire her",
-    a: "She connects data, AI and the business: she owns use cases from analysis through to adoption, has published machine learning research, and ships products people use. Add a First Class degree, CIMA business training and a record of leadership since school.",
+    a: "She connects data, AI and the business: she owns AI and analytics use cases and sees them adopted, has published machine learning research, and ships products people use. Add a First Class degree, CIMA business training and a record of leadership since school.",
     href: "/use-cases",
     label: "Use cases",
     keywords: ["hire", "hiring", "strength", "strengths", "good fit", "stand out", "recruit", "recommend", "why should"],
@@ -2086,18 +2077,17 @@ export const skillCloud: { name: string; weight: 1 | 2 | 3 | 4 | 5; group: "thin
   { name: "PMO", weight: 2, group: "delivery" },
   { name: "scikit-learn", weight: 1, group: "ai" },
   { name: "pandas", weight: 1, group: "ai" },
-  { name: "RAG pipelines", weight: 1, group: "ai" },
 ];
 
 // AI competencies, each backed by work published on this site.
 export const aiCompetencies = [
   { title: "Building and evaluating models", body: "PCOS Care: Chi-Square and ANOVA feature selection, SMOTE for class balance, and an enhanced Random Forest, published at IEEE ICAHS 2025." },
-  { title: "Explainable predictions", body: "PCOS Care shows which factors drove each prediction, so a person can understand the result, not just read it." },
-  { title: "Applied AI in a business", body: "At OCTAVE I own 6 AI and analytics use cases, from the analysis and solution design to the business using them." },
-  { title: "Measuring whether AI works", body: "Pilot and control comparisons where possible, separating association from proven impact." },
+  { title: "Explainable predictions", body: "PCOS Care shows which factors drove each prediction, so a person can understand the result." },
+  { title: "Applied AI in a business", body: "At OCTAVE I own 6 AI and analytics use cases. I do the analysis and solution design, and work with the business until they use them." },
+  { title: "Measuring whether AI works", body: "Pilot and control comparisons where possible, and before and after numbers when a pilot isn't possible." },
   { title: "Retrieval and agents", body: "The Ask me agent on this site retrieves and ranks published passages, and never invents an answer." },
   { title: "Generative AI prototyping", body: "A chatbot prototype for people newly diagnosed with neurodiverse conditions, Microsoft EMBRACE hackathon finalist." },
-  { title: "Responsible AI", body: "Screening aids, not diagnoses; quoted sources, not generated claims; confidential data kept out." },
+  { title: "Responsible AI", body: "PCOS Care is a screening aid, not a diagnosis. The Ask me agent only quotes my published work. Confidential data stays out." },
 ];
 
 // Speaking. Insights are drawn from Rachel's own speech notes for the panel.

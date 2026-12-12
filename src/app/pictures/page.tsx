@@ -4,7 +4,7 @@ import { identity } from "@/content/content";
 
 export const metadata: Metadata = {
   title: "In pictures",
-  description: "A visual record of my work and milestones.",
+  description: "Pictures from my work.",
 };
 
 const linkedin = identity.links.find((l) => l.label === "LinkedIn")?.href ?? "https://www.linkedin.com/";
@@ -13,7 +13,7 @@ export default function Pictures() {
   return (
     <div className="wrap page">
       <Folio right="In pictures, 30" />
-      <h1 className="pics-title">A visual record of my work and milestones.</h1>
+      <h1 className="pics-title">Pictures from my work.</h1>
 
       <section className="pics-sec first">
         <span className="kicker">Graduation</span>
@@ -103,7 +103,7 @@ export default function Pictures() {
             <figcaption>Microsoft EMBRACE hackathon, AI for Neurodiverse Learners, 2024.</figcaption>
           </figure>
           <figure>
-            <img loading="lazy" decoding="async" src="/images/mag/best-prefect.webp" alt="Newspaper photo of Rachel in her green school blazer receiving the Best School Prefect of the Year award" width={598} height={390} style={{ aspectRatio: "4 / 3" }} />
+            <img loading="lazy" decoding="async" src="/images/mag/best-prefect.webp" alt="Newspaper photo of Rachel in her green school blazer receiving the School Prefect of the Year award" width={598} height={390} style={{ aspectRatio: "4 / 3" }} />
             <figcaption>School Prefect of the Year, New Generation Awards, 2020.</figcaption>
           </figure>
           <figure>
@@ -135,7 +135,7 @@ export default function Pictures() {
         <span className="kicker">Find me online</span>
         <div className="online">
           <div>
-            <p style={{ fontFamily: "var(--serif)", fontSize: 36, lineHeight: 1.1 }}>Follow the work as it happens.</p>
+            <p style={{ fontFamily: "var(--serif)", fontSize: 36, lineHeight: 1.1 }}></p>
             <a className="btn" href={linkedin} style={{ alignSelf: "flex-start" }}>
               Connect on LinkedIn
             </a>

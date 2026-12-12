@@ -29,7 +29,7 @@ export default function Research() {
           <p>
             <b>Method.</b> {p.method}
           </p>
-          <p className="pull">A solution should be useful, understandable and sustainable.</p>
+          <p className="pull">It is a screening aid, not a diagnostic tool.</p>
           <dl className="facts">
             <div>
               <dt>Paper</dt>
