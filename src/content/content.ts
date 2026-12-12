@@ -314,24 +314,6 @@ export const octave = {
     title: "Measuring whether a use case works",
     body: "I design how each use case is checked, with pilot and control groups where possible and before and after where not. I start with operational measures such as billing activity, outlet reach and how closely recommendations are followed, then look at margin. Where there is no control group, I describe results as an association, not proven impact.",
   },
-  practice: [
-    {
-      title: "Field work",
-      body: "I join regular governance calls with area, regional and sales managers, and bring what I learn back into the use case.",
-    },
-    {
-      title: "Leadership and finance",
-      body: "I help prepare answers to challenging questions and shape slides that lead with the finding.",
-    },
-    {
-      title: "Decision logs",
-      body: "Decision logs, process maps and problem statements.",
-    },
-    {
-      title: "Checking",
-      body: "I reconcile numbers across dashboards and files and own the corrections.",
-    },
-  ],
   tools: ["Python", "PySpark", "SQL", "Databricks", "Delta Lake", "Power BI", "Excel"],
   roles: [
     {
@@ -1626,7 +1608,7 @@ export const magazine = {
   issue: "Issue 01",
   issueDate: "November 2026",
   strap: "Data, AI, Business, People",
-  coverHeadline: "I own 6 AI and analytics use cases for the FMCG business at OCTAVE, John Keells Holdings.",
+  coverHeadline: "I own 5 AI and analytics use cases for the FMCG business at OCTAVE, John Keells Holdings.",
   coverDeck: "Analyst, Data and AI at OCTAVE, John Keells Holdings. Published researcher and co-founder of Layer1 Studio.",
   useCasesHeadline: "The 6 use cases I own at OCTAVE.",
   useCasesDeck: "The AI and analytics use cases I own at OCTAVE, and my part in each.",

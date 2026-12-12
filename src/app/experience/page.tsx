@@ -39,14 +39,6 @@ export default function Experience() {
               <li key={d}>{d}</li>
             ))}
           </ul>
-          <div className="cards">
-            {octave.practice.map((p) => (
-              <div key={p.title} className="card">
-                <span className="meta">{p.title}</span>
-                <p className="small">{p.body}</p>
-              </div>
-            ))}
-          </div>
           <div>
             <span className="kicker">Career at OCTAVE</span>
             <ol className="ladder" style={{ marginTop: 10 }}>
