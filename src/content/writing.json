@@ -168,5 +168,38 @@
       "information-retrieval",
       "women-in-tech"
     ]
+  },
+  {
+    "link": "https://medium.com/@rachelcooray/the-man-who-asked-why-f472c3f9f2b1",
+    "title": "The Man Who Asked Why",
+    "subtitle": "Judea Pearl taught computers to reason under uncertainty. Then he spent decades arguing they still don’t understand cause and effect.",
+    "date": "2026-11-23T10:42:39.000Z",
+    "readMinutes": 5,
+    "cover": "https://cdn-images-1.medium.com/max/1024/1*xTj_ahL7tE7aWNJMf4NcPA.jpeg",
+    "series": "Other articles",
+    "number": null,
+    "tags": [
+      "history",
+      "statistics",
+      "artificial-intelligence",
+      "data-science",
+      "technology"
+    ]
+  },
+  {
+    "link": "https://medium.com/@rachelcooray/the-fix-she-never-wanted-to-make-4367e8201e2a",
+    "title": "The Fix She Never Wanted to Make",
+    "subtitle": "Radia Perlman spent a week solving a problem she believed shouldn’t exist. Her solution is still running.",
+    "date": "2026-11-23T10:40:02.000Z",
+    "readMinutes": 7,
+    "cover": "https://cdn-images-1.medium.com/max/520/1*1x7eiXjyQTWdc87vnO537w.png",
+    "series": "Other articles",
+    "number": null,
+    "tags": [
+      "history",
+      "women-in-tech",
+      "networking",
+      "technology"
+    ]
   }
 ]
