@@ -1,11 +1,28 @@
 [
   {
+    "link": "https://medium.com/@rachelcooray/the-ai-that-writes-poems-but-cant-spell-strawberry-bb158c802cac",
+    "title": "The AI That Writes Poems but Can’t Spell “Strawberry”",
+    "subtitle": "This story was written with the assistance of AI tools, which also made the pictures.",
+    "date": "2026-12-13T13:01:01.000Z",
+    "readMinutes": 1,
+    "cover": "https://cdn-images-1.medium.com/max/1024/1*XRjA-FHL90y6UMSQ96N-aA.png",
+    "series": "The AI Sketchbook",
+    "number": 2,
+    "tags": [
+      "chatgpt",
+      "artificial-intelligence",
+      "data-science",
+      "technology",
+      "llm"
+    ]
+  },
+  {
     "link": "https://medium.com/@rachelcooray/ai-just-found-cracks-in-the-internets-locks-should-you-panic-81264370cdfb",
     "title": "AI Just Found Cracks in the Internet’s Locks. Should You Panic?",
-    "subtitle": "On Saturday 5 December, OpenAI and Anthropic said their researchers, while testing unreleased AI models, separately found weaknesses in some of the cryptography that protects the internet.",
+    "subtitle": "This story was written with the assistance of AI tools, which also made the pictures.",
     "date": "2026-12-11T15:10:10.000Z",
-    "readMinutes": 2,
-    "cover": "https://cdn-images-1.medium.com/max/1024/1*wrVDy7JQxoOasideyU6y5A.png",
+    "readMinutes": 3,
+    "cover": "https://cdn-images-1.medium.com/max/1024/1*fCvDamF2coGbUfSlIFMjGQ.png",
     "series": "What Just Happened in AI",
     "number": 1,
     "tags": [
@@ -19,10 +36,10 @@
   {
     "link": "https://medium.com/@rachelcooray/chatgpt-is-autocomplete-that-read-the-library-4f0527c574a6",
     "title": "ChatGPT Is Autocomplete That Read the Library",
-    "subtitle": "Sam has until spring to save his bakery.",
+    "subtitle": "This story was written with the assistance of AI tools, which also made the pictures.",
     "date": "2026-12-06T13:01:01.000Z",
-    "readMinutes": 1,
-    "cover": "https://cdn-images-1.medium.com/max/1024/1*nNwORQXYZ-b-7u8r30wAIg.png",
+    "readMinutes": 2,
+    "cover": "https://cdn-images-1.medium.com/max/1024/1*c_bHzRbQpGjHD2LwGN_1Bg.png",
     "series": "The AI Sketchbook",
     "number": 1,
     "tags": [
