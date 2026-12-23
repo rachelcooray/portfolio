@@ -9,6 +9,7 @@
  */
 import { buildMagazinePassages, askFaqs, askMore } from "../src/content/content";
 import { respond, type Kind } from "../src/lib/agent";
+import { SHOW_WRITING } from "../src/content/writing";
 
 const passages = buildMagazinePassages();
 type Case = [question: string, kind: Kind, href?: string];
@@ -163,12 +164,14 @@ const cases: Case[] = [
   ["what are her top skills", "answer", "/skills"],
   ["Where has Rachel used TypeScript?", "answer"],
   ["Where has Rachel used Retrieval and ranking?", "answer"],
-  // Writing
+  // Writing (only while the Writing page is switched on)
+  ...(SHOW_WRITING ? ([
   ["what does she write about", "answer", "/writing"],
   ["does she have a blog", "answer", "/writing"],
   ["what is the ai sketchbook", "answer", "/writing"],
   ["tell me about what just happened in ai", "answer", "/writing"],
   ["where can I read her articles", "answer", "/writing"],
+  ] as Case[]) : []),
   // Second, unseen batch
   ["Can you tell me a bit about Rachel's background?", "answer"],
   ["what's she studying now", "answer"],
@@ -213,7 +216,7 @@ const cases: Case[] = [
   ["SELECT * FROM users", "none"],
 ];
 
-const BANNED = [/—/, /68\s?%/, /93\.75/, /83\.33/, /88\.89/, /40\s?%/, /\bLKR\b/, /FICTA/i, /\bnovel\b/i, /\bfiction\b/i];
+const BANNED = [...(SHOW_WRITING ? [] : [/medium\.com/i, /\/writing/, /Sketchbook/i]), /—/, /68\s?%/, /93\.75/, /83\.33/, /88\.89/, /40\s?%/, /\bLKR\b/, /FICTA/i, /\bnovel\b/i, /\bfiction\b/i];
 
 let pass = 0;
 const fails0: string[] = [];

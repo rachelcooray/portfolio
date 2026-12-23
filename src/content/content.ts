@@ -52,7 +52,7 @@ export const sections: Section[] = [
 // IDENTITY
 // ---------------------------------------------------------------------
 
-import { writing } from "./writing";
+import { writing, SHOW_WRITING } from "./writing";
 
 export const identity = {
   name: "Rachel Cooray",
@@ -68,7 +68,7 @@ export const identity = {
   summary:
     "Analyst, Data and AI at OCTAVE, John Keells Holdings. First Class Computer Science graduate, University of Westminster. Published researcher. Co-founder of Layer1 Studio.",
   // [CONFIRM] a third line: current personal build or research focus.
-  currently: ["Owning 6 AI and analytics use cases at OCTAVE.", "Building products with Layer1."],
+  currently: ["Owning 5 AI and analytics use cases at OCTAVE.", "Building products with Layer1."],
   bio: "I build analytics and AI systems that help people make decisions they can understand and act on. I work at the point where a model's output has to become a business decision, and I care most about the step in between: making the reasoning legible to the person who has to use it.",
   portrait: "/images/mag/rachel-portrait.webp",
   portraitAlt: "Rachel Cooray, standing, in a pale blue blouse, smiling at the camera",
@@ -82,7 +82,7 @@ export const identity = {
     { label: "GitHub", href: "https://github.com/rachelcooray" },
     { label: "ORCID", href: "https://orcid.org/0009-0009-3192-2669" },
     { label: "Google Scholar", href: "https://scholar.google.com/citations?user=et1P4LkAAAAJ" },
-    { label: "Medium", href: "https://medium.com/@rachelcooray" },
+    ...(SHOW_WRITING ? [{ label: "Medium", href: "https://medium.com/@rachelcooray" }] : []),
     { label: "CV", href: "/rachelcooray-cv.pdf" },
   ],
   orcid: "0009-0009-3192-2669",
@@ -107,7 +107,7 @@ export const selectedWork: WorkCard[] = [
   {
     id: "work-octave",
     kicker: "OCTAVE, John Keells Holdings",
-    title: "6 use cases for the FMCG business",
+    title: "5 use cases for the FMCG business",
     body: "Production planning, dispatch, replenishment, distributor margins and targets, and weather. The analysis has to be sound and the business has to use it.",
     href: "/case-studies/octave",
     linkLabel: "Read the case study",
@@ -275,7 +275,7 @@ export const octave = {
   company: "OCTAVE, John Keells Holdings",
   logo: "/images/logo-octave.jpeg",
   meta: "Colombo, Sri Lanka. Promoted from intern to associate to analyst.",
-  own: "I own 6 AI and analytics use cases for the FMCG business. I work with the data science and engineering teams, and present findings to sales, finance and senior management. I own 6 use cases for the FMCG business. I do the analysis, the solution design and the problem solving along the way: production planning, Permanent Dispatch Planning, the Distributor Replenishment System, Ice Cream Distributor Margins, Beverages Distributor Margins, and weather and sales.",
+  own: "I own 5 AI and analytics use cases for the FMCG business. I work with the data science and engineering teams, and present findings to sales, finance and senior management. I own 5 use cases for the FMCG business. I do the analysis, the solution design and the problem solving along the way: production planning, Permanent Dispatch Planning, the Distributor Replenishment System, Ice Cream and Beverages Distributor Margins, and weather and sales.",
   useCases: [
     {
       code: "DRS",
@@ -323,7 +323,7 @@ export const octave = {
       dateRange: "Jul 2026 to present",
       location: "Colombo, hybrid",
       details: [
-        "Owning 6 AI and analytics use cases for the FMCG business.",
+        "Owning 5 AI and analytics use cases for the FMCG business.",
         "Coordinate data science and engineering teams, sprints and priorities.",
         "Run project plans, sprints and RAID logs.",
         "Working directly with business stakeholders, including sales, finance, area and regional management.",
@@ -1192,7 +1192,7 @@ export const disciplineMap = [
   { id: "technology", label: "Technology", line: "Technology enables solutions.", evidence: "Layer1.Studio products, PCOS Care, independent builds" },
   { id: "data", label: "Data", line: "Data creates understanding.", evidence: "Distributor analytics at OCTAVE, ETL at London Success Academy" },
   { id: "business", label: "Business", line: "Business identifies value.", evidence: "Margin use cases at OCTAVE, CIMA Certificate in Business Accounting" },
-  { id: "strategy", label: "Strategy", line: "Strategy turns ideas into implementation.", evidence: "Owning 6 use cases: plans, sprints, RAID logs" },
+  { id: "strategy", label: "Strategy", line: "Strategy turns ideas into implementation.", evidence: "Owning 5 use cases: plans, sprints, RAID logs" },
   { id: "people", label: "People", line: "People make adoption possible.", evidence: "Governance calls with field managers, teaching, mentoring interns" },
 ];
 
@@ -1610,18 +1610,18 @@ export const magazine = {
   strap: "Data, AI, Business, People",
   coverHeadline: "I own 5 AI and analytics use cases for the FMCG business at OCTAVE, John Keells Holdings.",
   coverDeck: "Analyst, Data and AI at OCTAVE, John Keells Holdings. Published researcher and co-founder of Layer1 Studio.",
-  useCasesHeadline: "The 6 use cases I own at OCTAVE.",
+  useCasesHeadline: "The 5 use cases I own at OCTAVE.",
   useCasesDeck: "The AI and analytics use cases I own at OCTAVE, and my part in each.",
   footerLine: "Rachel Cooray. Analyst, Data and AI. Colombo, Sri Lanka.",
   pullQuote: "My work sits between data science, engineering and the commercial teams.",
   cover: {
-    story: { kicker: "Cover story", title: "The 6 use cases I own at OCTAVE.", dek: "The 6 AI and analytics use cases I own at OCTAVE, John Keells Holdings: production planning, dispatch, distributor ordering, two distributor margin schemes and weather." },
+    story: { kicker: "Cover story", title: "The 5 use cases I own at OCTAVE.", dek: "The 5 AI and analytics use cases I own at OCTAVE, John Keells Holdings: production planning, dispatch, distributor ordering, two distributor margin schemes and weather." },
     research: { kicker: "Research", title: "PCOS Care, from final year project to IEEE ICAHS 2025." },
     ask: { kicker: "New this issue", title: "Ask about my work. The agent only quotes what I've published, with the source." },
     alsoInside: "A First Class at Westminster, Head Prefect, 2020, Volunteering with the John Keells Foundation, Project Uplift",
   },
   useCasesIntro:
-    "As Analyst, Data and AI at OCTAVE, John Keells Holdings, I own 6 use cases for the FMCG business. I do the analysis, the solution design and the problem solving along the way, working with data science, engineering and the commercial teams who use the results. Each one asks the same question in a different place: is the distributor being asked for the right thing, and rewarded for the right reason?",
+    "As Analyst, Data and AI at OCTAVE, John Keells Holdings, I own 5 use cases for the FMCG business. I do the analysis, the solution design and the problem solving along the way, working with data science, engineering and the commercial teams who use the results. Each one asks the same question in a different place: is the distributor being asked for the right thing, and rewarded for the right reason?",
   chain: [
     { stage: "Factory", icon: "factory", label: "Production planning" },
     { stage: "Dispatch", icon: "truck", label: "Permanent Dispatch Planning" },
@@ -1695,14 +1695,14 @@ export function buildMagazinePassages(): Passage[] {
   const add = (section: SectionId, id: string, title: string, text: string, keywords: string[] = []) =>
     p.push({ id, section, title, text, keywords });
 
-  add(
+  if (SHOW_WRITING) add(
     "work",
     "writing-about",
     "Writing about AI",
     "Rachel writes short, hand-drawn explainers on AI on Medium. What Just Happened in AI explains the biggest AI story on Tuesdays and Thursdays. The AI Sketchbook follows a baker and a data scientist through one AI idea every Sunday. She also writes about the people and ideas behind modern computing and AI.",
     ["write", "writes", "writing", "medium", "blog", "articles", "article", "sketchbook", "what just happened", "explainers", "posts"],
   );
-  for (const w of writing.slice(0, 30)) add("work", `writing-${w.link.split("/").pop()}`, w.title, `${w.series === "Other articles" ? "An article" : `${w.series}, No. ${w.number}`}: ${w.title}. ${w.subtitle}`, ["writing", "medium", w.series.toLowerCase()]);
+  if (SHOW_WRITING) for (const w of writing.slice(0, 30)) add("work", `writing-${w.link.split("/").pop()}`, w.title, `${w.series === "Other articles" ? "An article" : `${w.series}, No. ${w.number}`}: ${w.title}. ${w.subtitle}`, ["writing", "medium", w.series.toLowerCase()]);
   add("work", "bio", "About Rachel", identity.bio, ["who", "about", "rachel", "background", "herself", "introduce"]);
   add("work", "magazine-intro", "What connects the work", `${magazine.useCasesHeadline} ${magazine.useCasesDeck} ${magazine.useCasesIntro}`, ["octave", "use cases", "value chain"]);
 
@@ -1937,7 +1937,7 @@ export const askFaqs = [
   },
   {
     q: "What does she do at OCTAVE?",
-    a: "She owns 6 AI and analytics use cases for the FMCG business: production planning, dispatch, distributor ordering, two distributor margin schemes and weather. For each one she does the analysis and solution design, and works with the business until they use it.",
+    a: "She owns 5 AI and analytics use cases for the FMCG business: production planning, dispatch, distributor ordering, two distributor margin schemes and weather. For each one she does the analysis and solution design, and works with the business until they use it.",
     href: "/use-cases",
     label: "Use cases",
     keywords: ["octave", "john keells", "jkh", "use cases", "analyst", "fmcg"],
@@ -1947,6 +1947,7 @@ export const askFaqs = [
 // Answers the Ask agent gives to common typed questions. Not shown as
 // buttons. Same rule: facts from this file only, written short.
 export const askMore = [
+  ...(SHOW_WRITING ? [
   {
     q: "What does she write about?",
     a: "Rachel writes short, hand-drawn explainers on AI on Medium: What Just Happened in AI, the biggest AI story explained on Tuesdays and Thursdays, and The AI Sketchbook, a baker, a data scientist and one AI idea every Sunday. She also writes about the people behind modern computing and AI.",
@@ -1954,6 +1955,7 @@ export const askMore = [
     label: "Writing",
     keywords: ["write", "writes", "writing", "medium", "blog", "articles", "article", "sketchbook", "what just happened", "explainers", "newsletter", "posts", "author"],
   },
+  ] : []),
   {
     q: "School exams",
     a: "Yes, at St. Bridget's Convent, Colombo. GCE A/L 2022: Chemistry A, English A, Physics B, Combined Mathematics B. GCE O/L 2018: 9 As, including English Language, Mathematics, Science, Business and Accounting Studies and ICT.",
@@ -1977,7 +1979,7 @@ export const askMore = [
   },
   {
     q: "Current role",
-    a: "Analyst, Data and AI at OCTAVE, John Keells Holdings, since July 2026, after moving from intern to associate to analyst. She owns 6 AI and analytics use cases for the FMCG business.",
+    a: "Analyst, Data and AI at OCTAVE, John Keells Holdings, since July 2026, after moving from intern to associate to analyst. She owns 5 AI and analytics use cases for the FMCG business.",
     href: "/experience",
     label: "Experience",
     keywords: ["current", "currently", "role", "title", "position", "now", "employer", "works", "where does she work"],
@@ -1998,7 +2000,7 @@ export const askMore = [
   },
   {
     q: "Leadership",
-    a: "Leadership runs through her record: Head Prefect of St. Bridget's Convent and School Prefect of the Year in 2020. At work she owns 6 AI and analytics use cases, co-founded Layer1 Studio and mentors its interns.",
+    a: "Leadership runs through her record: Head Prefect of St. Bridget's Convent and School Prefect of the Year in 2020. At work she owns 5 AI and analytics use cases, co-founded Layer1 Studio and mentors its interns.",
     href: "/education",
     label: "Education",
     keywords: ["leader", "leadership", "led", "lead", "manage", "management", "mentor", "prefect", "captain", "head prefect"],
@@ -2065,7 +2067,7 @@ export const skillCloud: { name: string; weight: 1 | 2 | 3 | 4 | 5; group: "thin
 export const aiCompetencies = [
   { title: "Building and evaluating models", body: "PCOS Care: Chi-Square and ANOVA feature selection, SMOTE for class balance, and an enhanced Random Forest, published at IEEE ICAHS 2025." },
   { title: "Explainable predictions", body: "PCOS Care shows which factors drove each prediction, so a person can understand the result." },
-  { title: "Applied AI in a business", body: "At OCTAVE I own 6 AI and analytics use cases. I do the analysis and solution design, and work with the business until they use them." },
+  { title: "Applied AI in a business", body: "At OCTAVE I own 5 AI and analytics use cases. I do the analysis and solution design, and work with the business until they use them." },
   { title: "Measuring whether AI works", body: "Pilot and control comparisons where possible, and before and after numbers when a pilot isn't possible." },
   { title: "Retrieval and agents", body: "The Ask me agent on this site retrieves and ranks published passages, and never invents an answer." },
   { title: "Generative AI prototyping", body: "A chatbot prototype for people newly diagnosed with neurodiverse conditions, Microsoft EMBRACE hackathon finalist." },

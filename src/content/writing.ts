@@ -16,3 +16,6 @@ export type WritingPost = {
 
 export const writing = data as WritingPost[];
 export const MEDIUM_URL = "https://medium.com/@rachelcooray";
+
+// Medium and the Writing page stay hidden until Rachel turns them on.
+export const SHOW_WRITING = false;

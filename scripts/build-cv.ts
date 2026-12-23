@@ -14,6 +14,7 @@ import { writeFileSync, mkdirSync, existsSync, rmSync, readFileSync } from "node
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
+import { SHOW_WRITING } from "../src/content/writing";
 import {
   identity,
   octave,
@@ -52,12 +53,12 @@ const contact = [
   "github.com/rachelcooray",
   `ORCID ${identity.orcid}`,
   "Google Scholar: Rachel Cooray",
-  "medium.com/@rachelcooray",
+  ...(SHOW_WRITING ? ["medium.com/@rachelcooray"] : []),
   identity.domain,
 ];
 
 const summary =
-  "Analyst, Data and AI at OCTAVE, John Keells Holdings, where I own 6 AI and analytics use cases for the FMCG business, from the analysis and solution design to the business using them. First Class Computer Science graduate from the University of Westminster, published researcher at IEEE ICAHS 2025, and co-founder of Layer1 Studio.";
+  "Analyst, Data and AI at OCTAVE, John Keells Holdings, where I own 5 AI and analytics use cases for the FMCG business, from the analysis and solution design to the business using them. First Class Computer Science graduate from the University of Westminster, published researcher at IEEE ICAHS 2025, and co-founder of Layer1 Studio.";
 
 const analyst = octave.roles[0];
 const useCases = magazine.useCases.map((u) => ({ code: u.code, stage: u.stage, name: u.name, line: firstSentence(u.line) }));
@@ -87,7 +88,7 @@ const blocks: Block[] = [
         org: analyst.company,
         when: analyst.dateRange,
         where: analyst.location,
-        bullets: [`Own 6 use cases across the value chain: ${useCases.map((u) => u.name).join(", ")}.`, ...roleBullets, `Tools: ${octave.tools.join(", ")}.`],
+        bullets: [`Own 5 use cases across the value chain: ${useCases.map((u) => u.name).join(", ")}.`, ...roleBullets, `Tools: ${octave.tools.join(", ")}.`],
       },
       { title: "Analytics Delivery Associate", org: octave.company, when: octave.roles[1].dateRange },
       { title: octave.roles[2].title, org: octave.company, when: octave.roles[2].dateRange },
@@ -137,7 +138,7 @@ const entry = (it: Item) =>
 // the QR on page 1; the toolkit, recognition and the robot again on page 2.
 const tools = [thinkingLayer, ...[...toolkitStack].reverse()];
 // Short, scannable lines for the magazine CV. The ATS CV keeps the full text.
-const INTRO = ["Analyst, Data and AI at OCTAVE, John Keells Holdings.", "Own 6 AI and analytics use cases for the FMCG business.", "First Class BSc Computer Science, University of Westminster.", "Published at IEEE ICAHS 2025. Co-founder, Layer1 Studio."];
+const INTRO = ["Analyst, Data and AI at OCTAVE, John Keells Holdings.", "Own 5 AI and analytics use cases for the FMCG business.", "First Class BSc Computer Science, University of Westminster.", "Published at IEEE ICAHS 2025. Co-founder, Layer1 Studio."];
 const OCTAVE_SHORT = ["Own each use case from analysis and solution design to adoption.", "Coordinate data science and engineering teams, sprints and priorities.", "Present findings to sales, finance and senior management.", "Measure impact with pilot and control comparisons.", "Promoted from intern to associate to analyst."];
 const BEYOND_SHORT = ["Head Prefect and School Prefect of the Year, 2020.", "Volunteer: John Keells Foundation, City of Dreams, Project Uplift.", "Customer service at UNIQLO, TK Maxx and EG On The Move.", "Student support at Clear Links; Sunday school teacher."];
 const folio = (left: string, n: string) => `<div class="folio"><span>${left}</span><span>${n} / 02</span></div>`;

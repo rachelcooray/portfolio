@@ -2,9 +2,10 @@ import Link from "next/link";
 import Folio from "@/components/mag/Folio";
 import { OpenAgain } from "@/components/mag/Opening";
 import { identity, magazine } from "@/content/content";
+import { SHOW_WRITING } from "@/content/writing";
 
 const TOC = [
-  { n: "04", href: "/use-cases", t: "Use cases", d: "The 6 projects I own at OCTAVE." },
+  { n: "04", href: "/use-cases", t: "Use cases", d: "The 5 projects I own at OCTAVE." },
   { n: "12", href: "/research", t: "PCOS Care", d: "Machine learning as a screening-support tool, published at IEEE ICAHS 2025." },
   { n: "14", href: "/projects", t: "Projects", d: "PCOS Care, Layer1 Studio and independent builds." },
   { n: "16", href: "/experience", t: "Experience", d: "OCTAVE, Layer1 Studio, London Success Academy, retail, support and teaching." },
@@ -15,7 +16,7 @@ const TOC = [
   { n: "28", href: "/news", t: "In the news", d: "Westminster, IEEE, John Keells, the Daily FT and LMD." },
   { n: "29", href: "/skills", t: "Skills", d: "The tools I use and where I used them." },
   { n: "30", href: "/pictures", t: "In pictures", d: "Graduation, the research, on stage, awards and builds." },
-  { n: "31", href: "/writing", t: "Writing", d: "Hand-drawn explainers on AI: What Just Happened in AI and The AI Sketchbook." },
+  ...(SHOW_WRITING ? [{ n: "31", href: "/writing", t: "Writing", d: "Hand-drawn explainers on AI: What Just Happened in AI and The AI Sketchbook." }] : []),
 ];
 
 export default function Cover() {

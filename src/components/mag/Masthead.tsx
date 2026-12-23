@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { SHOW_WRITING } from "@/content/writing";
 
 // The magazine's contents, as a spine down the left edge. Page numbers match
 // the contents page on the cover.
@@ -17,7 +18,7 @@ export const MAG_NAV = [
   { href: "/news", label: "In the news", n: "28" },
   { href: "/skills", label: "Skills", n: "29" },
   { href: "/pictures", label: "In pictures", n: "30" },
-  { href: "/writing", label: "Writing", n: "31" },
+  ...(SHOW_WRITING ? [{ href: "/writing", label: "Writing", n: "31" }] : []),
 ];
 
 export default function Masthead() {
